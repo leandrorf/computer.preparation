@@ -142,3 +142,4 @@ if ($failed) {
     exit 1
 }
 Write-Host "`nConcluido." -ForegroundColor Cyan
+exit 0  # sem isso, o codigo de saida seria o do ultimo 'winget list'

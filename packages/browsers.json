@@ -1,0 +1,8 @@
+{
+  "category": "Navegadores",
+  "packages": [
+    { "id": "Google.Chrome", "name": "Google Chrome" },
+    { "id": "Mozilla.Firefox.pt-BR", "name": "Mozilla Firefox (pt-BR)" },
+    { "id": "Opera.Opera", "name": "Opera" }
+  ]
+}

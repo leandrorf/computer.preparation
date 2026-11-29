@@ -8,6 +8,7 @@ Lista de programas para instalar em um Windows recém-formatado, usando o [winge
 computer.preparation/
 ├── install.ps1          # script que lê os JSON e instala via winget
 ├── packages/            # um arquivo por categoria
+│   ├── browsers.json    # Chrome, Firefox, Opera
 │   ├── containers.json  # WSL 2, Ubuntu 24.04, Docker Desktop
 │   ├── databases.json   # Redis Insight, DBeaver, ...
 │   ├── dev-tools.json   # Git, Visual Studio 2026, ...

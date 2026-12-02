@@ -3,6 +3,7 @@
   "packages": [
     { "id": "Git.Git", "name": "Git" },
     { "id": "GitHub.cli", "name": "GitHub CLI" },
+    { "id": "TortoiseGit.TortoiseGit", "name": "TortoiseGit" },
     { "id": "OpenJS.NodeJS.LTS", "name": "Node.js (LTS)" },
     { "id": "Postman.Postman", "name": "Postman" },
     {

@@ -1,6 +1,7 @@
 {
   "category": "Utilitarios",
   "packages": [
-    { "id": "7zip.7zip", "name": "7-Zip" }
+    { "id": "7zip.7zip", "name": "7-Zip" },
+    { "id": "Microsoft.WindowsTerminal", "name": "Windows Terminal" }
   ]
 }

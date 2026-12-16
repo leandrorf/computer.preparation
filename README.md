@@ -42,10 +42,17 @@ Atualizar o backup:
 
 ## Como usar
 
-Abra o PowerShell **como administrador** na pasta do repositório:
+No Windows recém-formatado, scripts `.ps1` vêm bloqueados (política `Restricted`), inclusive o
+profile do PowerShell. Libere uma vez para o seu usuário (não precisa de administrador):
 
 ```powershell
-Set-ExecutionPolicy -Scope Process Bypass -Force
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned -Force
+```
+
+Depois abra o PowerShell **como administrador** na pasta do repositório:
+
+```powershell
+Set-ExecutionPolicy -Scope Process Bypass -Force   # só para esta sessão
 
 .\install.ps1                          # instala tudo
 .\install.ps1 -Category editors        # só uma categoria
